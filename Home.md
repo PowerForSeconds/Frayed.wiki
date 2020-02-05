@@ -1,1 +1,2 @@
-Welcome to the Frayed wiki!
+#Frayed
+Frayed is a terrible language.
