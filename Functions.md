@@ -6,3 +6,5 @@ Currently 4:
 * [ADD function](https://github.com/PowerForSeconds/Frayed/wiki/ADD-function)
 * [SUB function](https://github.com/PowerForSeconds/Frayed/wiki/SUB-function)
 * [GOTO function](https://github.com/PowerForSeconds/Frayed/wiki/GOTO-function)
+* [Comment function](https://github.com/PowerForSeconds/Frayed/wiki/Comment-function)
+* [RETURN function](https://github.com/PowerForSeconds/Frayed/wiki/RETURN-function)
